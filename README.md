@@ -1,96 +1,20 @@
-# 👋 Hi, I’m Vinay  
+# Vinay Boppidi
 
-I’m a **Machine Learning Engineer in Training**, focused on **building and debugging ML systems from scratch**, with a strong interest in **optimization, numerical stability, and model behavior**.
+I’m a B.E. Artificial Intelligence & Machine Learning student at Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad. I build applied ML projects in computer vision and recommendation systems, and I like making model behavior visible through baselines, diagnostics, and tests.
 
-> *“Loss functions don’t just measure error — they define how algorithms evolve and adapt.”*
+## Selected projects
 
-➡️ **Start with my flagship repository**:  
-🧠 **[ML From Scratch](https://github.com/vinay-2006/ml-from-scratch)**
+| Project | What to look at |
+| --- | --- |
+| [TrafficVision](https://github.com/vinay-2006/trafficVision) | Vehicle detection and tracking with YOLO and ByteTrack, plus calibrated speed estimates, traffic counts, and explainable incident flags. |
+| [CineMatch ML](https://github.com/vinay-2006/movie_recomendation) | A MovieLens recommender that combines PyTorch matrix factorization with TF-IDF, compares ranking against a popularity baseline, and serves results through FastAPI. |
+| [ML From Scratch](https://github.com/vinay-2006/ml-from-scratch) | NumPy implementations of linear and logistic regression, with notebooks that show how optimization and numerical safeguards affect training. |
+| [SATHARK](https://github.com/vinay-2006/Sathark) | A hackathon project for civic complaint intake, duplicate detection, and officer review. |
+| [CBIT Lost & Found](https://github.com/vinay-2006/CBIT_lost_found) | A campus reporting and recovery app built with React, Express, and MongoDB. |
 
----
+## What I work with
 
-## 🔍 Core Focus Areas  
+**ML and data:** Python, NumPy, pandas, scikit-learn, PyTorch, OpenCV  
+**Applications:** FastAPI, React, TypeScript, SQL
 
-- 🧠 **Machine Learning from First Principles**  
-  - Linear Regression, Logistic Regression, Gradient Descent (NumPy-only)  
-
-- 📐 **Mathematics Behind Learning Algorithms**  
-  - Vector geometry & projections  
-  - Probability in classification  
-  - Calculus for gradients & optimization  
-
-- ⚙️ **Optimization & Numerical Stability**  
-  - Logit clipping, epsilon-safe loss  
-  - Diagnosing vanishing / exploding gradients  
-
-- 📊 **End-to-End ML Pipelines**  
-  - Data preprocessing → training → evaluation  
-  - Metrics beyond accuracy (Precision, Recall)
-
----
-
-## ⭐ Featured Projects  
-
-### 🧠 ML From Scratch (Flagship)  
-🔗 [ML From Scratch](https://github.com/vinay-2006/ml-from-scratch)  
-
-**What this demonstrates:**
-- 🚀 Gradient Descent derived and implemented from scratch  
-- 🛡️ Numerical stability via logit clipping & epsilon-safe log loss  
-- 📈 Diagnostic visualizations:  
-  - Loss convergence curves  
-  - Decision boundary evolution (GIF)  
-  - Confusion matrix analysis  
-- 🎯 **~92% accuracy**, comparable to `sklearn` baselines  
-
-➡️ *This repository best represents my ML engineering depth.*
-
----
-
-### 📐 ML Math Foundations  
-🔗 [ML Math Foundations](https://github.com/vinay-2006/ml-math-foundations)  
-
-- Linear algebra: vectors, projections, geometry  
-- Calculus: gradients, chain rule, optimization intuition  
-- Probability & loss functions  
-
-➡️ *The theoretical backbone that directly feeds into my ML implementations.*
-
----
-
-### 📊 Data Analysis Basics  
-🔗 [Data Analysis Basics](https://github.com/vinay-2006/data-analysis-basics)  
-
-- Data cleaning & preprocessing pipelines  
-- Exploratory analysis with NumPy & Pandas  
-- Reproducible notebook workflows  
-
-➡️ *Focus on real-world data readiness before modeling.*
-
----
-
-## 🛠 Tools & Technologies  
-
-- 🐍 **Python (3.8+)** — core language  
-- 🧮 **NumPy** — vectorized computation & linear algebra  
-- 📊 **Pandas** — data wrangling & preprocessing  
-- 📔 **Jupyter Notebooks** — experiments & diagnostics  
-
----
-
-## 📌 Current Direction  
-
-- Deepening intuition around **optimization & generalization**  
-- Extending from-scratch pipelines to **public real-world datasets**  
-- Preparing for **AIML / ML Engineering roles**
-
----
-
-## 🤝 Let’s Connect  
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/vinay-boppidi-b5216b351/)  
-📧 **Email**: [boppidivinayred@gmail.com](mailto:boppidivinayred@gmail.com)
-
-Feel free to reach out to discuss ML systems, optimization, or collaboration.
-
----
+[LinkedIn](https://www.linkedin.com/in/vinay-boppidi-b5216b351) · [More repositories](https://github.com/vinay-2006?tab=repositories)
